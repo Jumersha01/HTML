@@ -1,0 +1,44 @@
+h1{
+    text-align: center;
+    
+}
+h3{
+    text-align: center;
+}
+body{
+    background-color: rgb(236, 239, 225);
+}
+.both{
+    width: 50%;
+    height: 10%;
+    border: 1px solid ;
+    display: inline-block;
+}
+.left{
+    display: inline-block;
+    width:450px;
+    
+    margin-right: 100px;
+
+}
+.right{
+   display: inline-block;
+   
+   
+  
+}
+    
+/* }
+table{
+    border: 1px solid black;
+    width: 450px;
+    position: relative;
+
+    
+} */
+ .mini{
+    border: 1px solid black;
+ }
+ a{
+    text-decoration: none;
+ }
